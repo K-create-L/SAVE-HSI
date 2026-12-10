@@ -1,6 +1,6 @@
 # SAVE
 
-**SAVE: Preservation-Anchored Spectral–Visible Fusion for Cross-Scene Hyperspectral Classification**  
+**Safeguarded Alignment and Visible Evidence for Cross-Scene Hyperspectral Classification with Frozen Foundation Models**  
 Kai Li and Ke-Kun Huang · School of Mathematics, Jiaying University
 
 SAVE combines spectral evidence and visible context with predictions from a trained hyperspectral classifier. This initial release contains the self-contained running example from Table I and Figure 2. The full experimental implementation will be released after the paper is accepted.
